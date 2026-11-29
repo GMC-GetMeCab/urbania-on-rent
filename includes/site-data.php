@@ -75,6 +75,26 @@ $blogs = [
         'excerpt' => 'Riverside cafes, Manikaran Sahib, the Kheerganga trek and Tosh: a Parvati Valley group trip by Force Urbania hire from Delhi.'],
     'delhi-to-lansdowne' => ['title' => 'Delhi to Lansdowne: A Quiet Hill Weekend by Force Urbania', 'dest' => 'Lansdowne', 'cat' => 'hill', 'tag' => 'Quiet Hills', 'region' => 'Uttarakhand', 'dist' => '260 km', 'time' => '6 hrs', 'read' => 4, 'route' => 'delhi-to-lansdowne-urbania-on-rent.php',
         'excerpt' => 'A peaceful cantonment hill town with pine forests, Bhulla Tal and Tip-n-Top views, an easy weekend by Force Urbania from Delhi.'],
+    'delhi-to-vaishno-devi' => ['title' => 'Delhi to Vaishno Devi (Katra) Yatra by Force Urbania', 'dest' => 'Vaishno Devi', 'cat' => 'spiritual', 'tag' => 'Pilgrimage', 'region' => 'Jammu & Kashmir', 'dist' => '650 km', 'time' => '12 hrs', 'read' => 6, 'route' => 'delhi-to-vaishno-devi-urbania-on-rent.php',
+        'excerpt' => 'Overnight drive to Katra, yatra registration, the trek, battery cars and helicopter options, and Bhairon Baba darshan for the whole family.'],
+    'delhi-to-pushkar' => ['title' => 'Delhi to Pushkar & Ajmer Road Trip by Force Urbania', 'dest' => 'Pushkar', 'cat' => 'spiritual', 'tag' => 'Pilgrimage', 'region' => 'Rajasthan', 'dist' => '410 km', 'time' => '7.5 hrs', 'read' => 5, 'route' => 'delhi-to-pushkar-urbania-on-rent.php',
+        'excerpt' => 'The Brahma temple, the ghats of Pushkar Sarovar, Ajmer Sharif and the camel fair, in a relaxed Rajasthan weekend by Force Urbania.'],
+    'delhi-to-dalhousie' => ['title' => 'Delhi to Dalhousie & Khajjiar by Force Urbania', 'dest' => 'Dalhousie', 'cat' => 'hill', 'tag' => 'Himalayas', 'region' => 'Himachal', 'dist' => '560 km', 'time' => '11 hrs', 'read' => 5, 'route' => 'delhi-to-dalhousie-urbania-on-rent.php',
+        'excerpt' => 'Colonial churches, pine forests and the meadow of Khajjiar, the "Mini Switzerland of India", on a calm hill trip by Force Urbania.'],
+    'delhi-to-auli' => ['title' => 'Delhi to Auli: Snow and Skiing Trip by Force Urbania', 'dest' => 'Auli', 'cat' => 'hill', 'tag' => 'Snow & Skiing', 'region' => 'Uttarakhand', 'dist' => '500 km', 'time' => '12 hrs', 'read' => 5, 'route' => 'delhi-to-auli-urbania-on-rent.php',
+        'excerpt' => 'India’s best-known ski slopes, the Joshimath ropeway and Nanda Devi views: a winter snow trip from Delhi by Force Urbania.'],
+    'delhi-to-chopta' => ['title' => 'Delhi to Chopta, Tungnath & Chandrashila by Force Urbania', 'dest' => 'Chopta', 'cat' => 'hill', 'tag' => 'Trek & Meadows', 'region' => 'Uttarakhand', 'dist' => '440 km', 'time' => '11 hrs', 'read' => 5, 'route' => 'delhi-to-chopta-urbania-on-rent.php',
+        'excerpt' => 'The "Mini Switzerland of Uttarakhand", the world’s highest Shiva temple at Tungnath and sunrise from Chandrashila peak.'],
+    'delhi-to-prayagraj' => ['title' => 'Delhi to Prayagraj: Triveni Sangam Yatra by Force Urbania', 'dest' => 'Prayagraj', 'cat' => 'spiritual', 'tag' => 'Sangam', 'region' => 'Uttar Pradesh', 'dist' => '680 km', 'time' => '10 hrs', 'read' => 5, 'route' => 'delhi-to-prayagraj-urbania-on-rent.php',
+        'excerpt' => 'A holy dip at the Triveni Sangam, Hanuman Mandir and Anand Bhawan, with Ayodhya or Varanasi on the same trip.'],
+    'delhi-to-lucknow' => ['title' => 'Delhi to Lucknow: Nawabi Food and Heritage Trip by Force Urbania', 'dest' => 'Lucknow', 'cat' => 'heritage', 'tag' => 'Nawabi Heritage', 'region' => 'Uttar Pradesh', 'dist' => '550 km', 'time' => '7 hrs', 'read' => 5, 'route' => 'delhi-to-lucknow-urbania-on-rent.php',
+        'excerpt' => 'The Bara Imambara and Bhool Bhulaiya, Rumi Darwaza, Chowk’s kebabs and chikankari shopping, all on the expressway from Delhi.'],
+    'delhi-to-mount-abu' => ['title' => 'Delhi to Mount Abu: Rajasthan’s Only Hill Station by Force Urbania', 'dest' => 'Mount Abu', 'cat' => 'hill', 'tag' => 'Rajasthan Hills', 'region' => 'Rajasthan', 'dist' => '750 km', 'time' => '12 hrs', 'read' => 5, 'route' => 'delhi-to-mount-abu-urbania-on-rent.php',
+        'excerpt' => 'The marble Dilwara temples, Nakki Lake, Sunset Point and Guru Shikhar, on a long Rajasthan road trip by Force Urbania.'],
+    'delhi-to-neemrana' => ['title' => 'Delhi to Neemrana: A Fort Weekend Close to Delhi by Force Urbania', 'dest' => 'Neemrana', 'cat' => 'heritage', 'tag' => 'Fort Getaway', 'region' => 'Rajasthan', 'dist' => '125 km', 'time' => '2.5 hrs', 'read' => 4, 'route' => 'delhi-to-neemrana-urbania-on-rent.php',
+        'excerpt' => 'A 15th-century fort-palace, zip-lining and a stepwell, just two and a half hours from Delhi: perfect for team outings and family lunches.'],
+    'delhi-to-bir-billing' => ['title' => 'Delhi to Bir Billing: Paragliding Capital of India by Force Urbania', 'dest' => 'Bir Billing', 'cat' => 'hill', 'tag' => 'Paragliding', 'region' => 'Himachal', 'dist' => '510 km', 'time' => '11 hrs', 'read' => 5, 'route' => 'delhi-to-bir-biling-urbania-on-rent.php',
+        'excerpt' => 'Tandem paragliding from Billing, Tibetan monasteries in Bir and cafes with Dhauladhar views: an adventure trip for friends.'],
 ];
 
 $blog_landmark_alts = [
@@ -99,6 +119,16 @@ $blog_landmark_alts = [
     'delhi-to-ranthambore' => 'Bengal tiger in Ranthambore National Park, Rajasthan',
     'delhi-to-kasol' => 'Parvati valley near Kasol, Kullu district, Himachal Pradesh',
     'delhi-to-lansdowne' => 'Hills and winding road around Lansdowne in the monsoon, Uttarakhand',
+    'delhi-to-vaishno-devi' => 'Shri Mata Vaishno Devi shrine in the Trikuta hills above Katra, Jammu & Kashmir',
+    'delhi-to-pushkar' => 'Ghats on Pushkar Lake at sunset, Pushkar, Rajasthan',
+    'delhi-to-dalhousie' => 'Pine-covered hills and town of Dalhousie, Himachal Pradesh',
+    'delhi-to-auli' => 'Snow slopes of Auli with Himalayan peaks, Uttarakhand',
+    'delhi-to-chopta' => 'Tungnath temple above Chopta, Uttarakhand',
+    'delhi-to-prayagraj' => 'Boats at the Triveni Sangam, the meeting of the Ganga and Yamuna in Prayagraj',
+    'delhi-to-lucknow' => 'Rumi Darwaza, the grand Nawabi gateway of Lucknow, Uttar Pradesh',
+    'delhi-to-mount-abu' => 'Marble carvings of the Dilwara Jain temples, Mount Abu, Rajasthan',
+    'delhi-to-neemrana' => 'View over the Aravalli plains from Neemrana, Rajasthan',
+    'delhi-to-bir-billing' => 'Green Kangra valley around Bir seen from above, Himachal Pradesh',
 ];
 
 foreach ($blogs as $slug => &$b) {

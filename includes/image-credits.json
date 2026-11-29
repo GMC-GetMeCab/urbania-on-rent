@@ -7701,5 +7701,135 @@
                 "url": "blog-delhi-to-lansdowne.php"
             }
         ]
+    },
+    {
+        "subject": "Snowfall in Vaishno Devi",
+        "artist": "Yatin. 123",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Snowfall_in_Vaishno_Devi.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Vaishno Devi (Katra) Yatra by Force Urbania",
+                "url": "blog-delhi-to-vaishno-devi.php"
+            }
+        ]
+    },
+    {
+        "subject": "Evening lights by the Pushkar Lake, Pushkar",
+        "artist": "Felipe Skroski from Wellington, New Zealand",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Evening_lights_by_the_Pushkar_Lake%2C_Pushkar.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Pushkar & Ajmer Road Trip by Force Urbania",
+                "url": "blog-delhi-to-pushkar.php"
+            }
+        ]
+    },
+    {
+        "subject": "Dalhouise 1",
+        "artist": "Arkadeep Meta",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dalhouise_1.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Dalhousie & Khajjiar by Force Urbania",
+                "url": "blog-delhi-to-dalhousie.php"
+            }
+        ]
+    },
+    {
+        "subject": "Auli Himalayas",
+        "artist": "Vaibhav 369",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Auli_Himalayas.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Auli: Snow and Skiing Trip by Force Urbania",
+                "url": "blog-delhi-to-auli.php"
+            }
+        ]
+    },
+    {
+        "subject": "Tungnath temple",
+        "artist": "Varun Shiv Kapur",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Chopta, Tungnath & Chandrashila by Force Urbania",
+                "url": "blog-delhi-to-chopta.php"
+            }
+        ]
+    },
+    {
+        "subject": "NorthIndiaCircuit 250",
+        "artist": "L1CENSET0K1LL at English Wikipedia",
+        "license": "Public domain",
+        "license_url": "",
+        "page": "https://commons.wikimedia.org/wiki/File:NorthIndiaCircuit_250.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Prayagraj: Triveni Sangam Yatra by Force Urbania",
+                "url": "blog-delhi-to-prayagraj.php"
+            }
+        ]
+    },
+    {
+        "subject": "Rumi Darwaza - DSC2797-01",
+        "artist": "Rishabhgpt",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rumi_Darwaza_-_DSC2797-01.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Lucknow: Nawabi Food and Heritage Trip by Force Urbania",
+                "url": "blog-delhi-to-lucknow.php"
+            }
+        ]
+    },
+    {
+        "subject": "Delwada",
+        "artist": "Malaiya at en.wikipedia",
+        "license": "GFDL",
+        "license_url": "http://www.gnu.org/copyleft/fdl.html",
+        "page": "https://commons.wikimedia.org/wiki/File:Delwada.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Mount Abu: Rajasthan’s Only Hill Station by Force Urbania",
+                "url": "blog-delhi-to-mount-abu.php"
+            }
+        ]
+    },
+    {
+        "subject": "Neemrana Fort Palace terrace and the town below",
+        "artist": "RunningToddler",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Neemrana_Fort_Palace_terrace_and_the_town_below.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Neemrana: A Fort Weekend Close to Delhi by Force Urbania",
+                "url": "blog-delhi-to-neemrana.php"
+            }
+        ]
+    },
+    {
+        "subject": "An aerial view of Bir, Kangra valley sights nature culture Himachal Pradesh India 2015",
+        "artist": "Fredi Bach from Switzerland",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Bir%2C_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg",
+        "used_on": [
+            {
+                "title": "Delhi to Bir Billing: Paragliding Capital of India by Force Urbania",
+                "url": "blog-delhi-to-bir-billing.php"
+            }
+        ]
     }
 ]
