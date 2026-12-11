@@ -54,6 +54,7 @@ $counts = array_count_values(array_column($rest, 'cat'));
                 <button data-filter="hill"><i class="fas fa-mountain"></i> Hill stations (<?php echo $counts['hill'] ?? 0; ?>)</button>
                 <button data-filter="heritage"><i class="fas fa-landmark"></i> Heritage &amp; royal (<?php echo $counts['heritage'] ?? 0; ?>)</button>
                 <button data-filter="spiritual"><i class="fas fa-om"></i> Spiritual &amp; pilgrimage (<?php echo $counts['spiritual'] ?? 0; ?>)</button>
+                <button data-filter="guide"><i class="fas fa-users"></i> Weddings, airport &amp; family (<?php echo $counts['guide'] ?? 0; ?>)</button>
             </div>
 
             <div class="bl-grid" id="blogGrid">

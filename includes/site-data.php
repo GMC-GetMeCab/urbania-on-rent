@@ -35,6 +35,28 @@ $fleet = [
 $blogs = [
     'delhi-to-jaipur'    => ['title' => 'The Ultimate Delhi to Jaipur Road Trip Guide', 'dest' => 'Jaipur', 'cat' => 'heritage', 'tag' => 'Heritage', 'region' => 'Rajasthan', 'dist' => '280 km', 'time' => '4 hrs', 'read' => 5, 'route' => 'delhi-to-jaipur-urbania.php',
         'excerpt' => 'The new expressway, a Neemrana Fort stop, and why a luxury Force Urbania on rent in Delhi is the best way to tour the Pink City.'],
+    'haridwar-kumbh-mela-2027-with-parents' => ['title' => 'Haridwar Kumbh Mela 2027 with Parents: A Comfortable Plan by Force Urbania', 'dest' => 'Kumbh 2027', 'cat' => 'spiritual', 'tag' => 'Kumbh 2027', 'region' => 'Uttarakhand', 'dist' => 'Kumbh guide', 'time' => '3 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'The right dates, less walking and quieter ghats, so that your parents enjoy the Kumbh instead of surviving it.'],
+    'wedding-guest-transport-urbania-mehendi-to-vidaai' => ['title' => 'Wedding Transport Plan: Force Urbania from Mehendi to Vidaai', 'dest' => 'Weddings', 'cat' => 'guide', 'tag' => 'Weddings', 'region' => 'Delhi NCR', 'dist' => 'Wedding guide', 'time' => '5 functions', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Who needs a ride, when, and in which vehicle: one clear plan for the whole wedding.'],
+    'delhi-airport-pickup-urbania-family-vip' => ['title' => 'Delhi Airport Pickup by Force Urbania: For Families, NRIs and Business Guests', 'dest' => 'Airport', 'cat' => 'guide', 'tag' => 'Airport', 'region' => 'Delhi NCR', 'dist' => 'Airport guide', 'time' => 'T1, T2 &amp; T3', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'One vehicle, one driver and every suitcase, whether it is grandma from Canada or a team of directors.'],
+    'delhi-railway-station-pickup-elders-urbania' => ['title' => 'Delhi Railway Station Pickup with Elders: Wheelchairs, Porters and the Right Exit', 'dest' => 'Railway station', 'cat' => 'guide', 'tag' => 'Railway station', 'region' => 'Delhi NCR', 'dist' => 'Station guide', 'time' => '5 stations', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Long platforms and steep bridges are hard on old knees. A little planning makes it easy.'],
+    'family-reunion-trip-from-delhi-urbania' => ['title' => 'Family Reunion Trip from Delhi: Three Generations in One Force Urbania', 'dest' => 'Family trip', 'cat' => 'guide', 'tag' => 'Family trip', 'region' => 'Delhi to Jaipur', 'dist' => 'Family guide', 'time' => '3 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Nana ji wants temples, teenagers want Wi-Fi and toddlers want naps. Here is a plan for everyone.'],
+    'dharamshala-dalhousie-amritsar-mountain-tour-urbania' => ['title' => 'Dharamshala, Dalhousie and Amritsar: 7 Day Mountain Tour by Force Urbania', 'dest' => 'Mountain tour', 'cat' => 'hill', 'tag' => 'Mountain tour', 'region' => 'Himachal &amp; Punjab', 'dist' => 'Mountain tour', 'time' => '7 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'The Golden Temple, snow peaks and Tibetan monasteries, with no crowd like Manali.'],
+    'kumaon-tour-nainital-kausani-corbett-urbania' => ['title' => 'Kumaon Tour by Force Urbania: Nainital, Kausani and Jim Corbett in 6 Days', 'dest' => 'Mountain tour', 'cat' => 'hill', 'tag' => 'Mountain tour', 'region' => 'Uttarakhand', 'dist' => 'Mountain tour', 'time' => '6 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'A lake town, a 300 km wall of snow peaks and a jungle safari, all in one easy loop.'],
+    'destination-wedding-jaipur-udaipur-urbania' => ['title' => 'Destination Wedding in Jaipur or Udaipur: Moving 50 Guests from Delhi', 'dest' => 'Weddings', 'cat' => 'guide', 'tag' => 'Weddings', 'region' => 'Rajasthan', 'dist' => 'Wedding guide', 'time' => 'Jaipur &amp; Udaipur', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Road, rail or air? How to bring fifty guests to a palace wedding on time and in good spirits.'],
+    'golden-triangle-tour-foreign-guests-urbania' => ['title' => 'Golden Triangle with Foreign Guests: 5 Day Force Urbania Plan', 'dest' => 'Golden Triangle', 'cat' => 'heritage', 'tag' => 'Golden Triangle', 'region' => 'Delhi, Agra, Jaipur', 'dist' => 'Heritage tour', 'time' => '5 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Show them the best of India in five days, without rushing, upset stomachs or ticket queues.'],
+    'urbania-vs-innova-vs-mini-bus-family-group' => ['title' => 'Force Urbania vs Innova Crysta vs Mini Bus: Which Is Right for Your Group?', 'dest' => 'Vehicle guide', 'cat' => 'guide', 'tag' => 'Vehicle guide', 'region' => 'North India', 'dist' => 'Vehicle guide', 'time' => '6 to 25 people', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Six people or sixteen? City wedding or mountain road? Choose the right vehicle in two minutes.'],
+    'char-dham-yatra-2027-early-planning-urbania' => ['title' => 'Char Dham Yatra 2027: Early Planning Guide for Families and Groups', 'dest' => 'Char Dham 2027', 'cat' => 'spiritual', 'tag' => 'Char Dham 2027', 'region' => 'Uttarakhand', 'dist' => 'Yatra guide', 'time' => '12 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Start in January, travel in May and avoid the scramble: a month by month checklist.'],
     'delhi-to-agra'      => ['title' => 'Journey to the Taj: Delhi to Agra Guide', 'dest' => 'Agra', 'cat' => 'heritage', 'tag' => 'Heritage', 'region' => 'Uttar Pradesh', 'dist' => '210 km', 'time' => '3 hrs', 'read' => 4, 'route' => 'delhi-to-agra-urbania.php',
         'excerpt' => 'Cruise the Yamuna Expressway, catch a sunrise Taj Mahal view, and plan the perfect day trip with Urbania hire in Delhi.'],
     'delhi-to-manali'    => ['title' => 'Escaping to the Hills: Delhi to Manali', 'dest' => 'Manali', 'cat' => 'hill', 'tag' => 'Himalayas', 'region' => 'Himachal', 'dist' => '530 km', 'time' => '11 hrs', 'read' => 7, 'route' => 'delhi-to-manali-urbania.php',
@@ -236,6 +258,17 @@ $blogs = [
 ];
 
 $blog_landmark_alts = [
+    'haridwar-kumbh-mela-2027-with-parents' => 'Har Ki Pauri ghat in Haridwar at Ganga Aarti time',
+    'wedding-guest-transport-urbania-mehendi-to-vidaai' => 'Indian wedding ceremony with traditional rituals',
+    'delhi-airport-pickup-urbania-family-vip' => 'Arrivals hall with mudra sculptures at Delhi airport Terminal 3',
+    'delhi-railway-station-pickup-elders-urbania' => 'New Delhi railway station sign on a platform',
+    'family-reunion-trip-from-delhi-urbania' => 'Jal Mahal palace on the lake in Jaipur',
+    'dharamshala-dalhousie-amritsar-mountain-tour-urbania' => 'Snow on the Dhauladhar mountains above Dharamshala',
+    'kumaon-tour-nainital-kausani-corbett-urbania' => 'Naini Lake surrounded by hills at Nainital',
+    'destination-wedding-jaipur-udaipur-urbania' => 'Sunset over Lake Pichola in Udaipur',
+    'golden-triangle-tour-foreign-guests-urbania' => 'Amber Fort near Jaipur',
+    'urbania-vs-innova-vs-mini-bus-family-group' => 'Winding mountain highway through forest in Himachal Pradesh',
+    'char-dham-yatra-2027-early-planning-urbania' => 'Badrinath temple in the Himalayas, Uttarakhand',
     'delhi-to-jaipur'    => 'Hawa Mahal Palace of Winds in Jaipur, Rajasthan',
     'delhi-to-agra'      => 'Taj Mahal marble monument in Agra, Uttar Pradesh',
     'delhi-to-manali'    => 'Snow-covered mountain peaks in Manali, Himachal Pradesh',
@@ -342,7 +375,7 @@ foreach ($blogs as $slug => &$b) {
     $b['slug'] = $slug;
     $b['url']  = 'blog-' . $slug . '.php';
     $b['img']  = 'images/blog_' . str_replace('delhi-to-', 'delhi_', $slug) . '.jpg';
-    $b['alt']  = ($blog_landmark_alts[$slug] ?? ('Scenic landscape in ' . $b['dest'])) . ' – Delhi to ' . $b['dest'] . ' Urbania on rent for family & group tours';
+    $b['alt']  = !empty($b['guide']) ? $blog_landmark_alts[$slug] : ($blog_landmark_alts[$slug] ?? ('Scenic landscape in ' . $b['dest'])) . ' – Delhi to ' . $b['dest'] . ' Urbania on rent for family & group tours';
 }
 unset($b);
 
