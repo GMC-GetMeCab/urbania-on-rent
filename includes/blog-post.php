@@ -7,7 +7,8 @@ $post = $blogs[$post_slug];
 $dest = $post['dest'];
 $dest_lc = strtolower($dest);
 
-$page_keywords = "delhi to {$dest_lc} road trip, delhi to {$dest_lc} by road, delhi to {$dest_lc} urbania, force urbania on rent delhi to {$dest_lc}, {$dest_lc} trip from delhi, luxury force urbania on rent in delhi, urbania with driver for {$dest_lc}";
+$is_guide = !empty($post['guide']); // topic guides (weddings, airport...) that are not a single "Delhi to X" route
+$page_keywords = $post_keywords ?? "delhi to {$dest_lc} road trip, delhi to {$dest_lc} by road, delhi to {$dest_lc} urbania, force urbania on rent delhi to {$dest_lc}, {$dest_lc} trip from delhi, luxury force urbania on rent in delhi, urbania with driver for {$dest_lc}";
 $extra_css = ['css/home.css', 'css/pages.css'];
 $hide_breadcrumb = true;
 $og_type = 'article';
@@ -47,8 +48,8 @@ include __DIR__ . '/../header.php';
                 <h1><?php echo $heading_html; ?></h1>
                 <p class="pg-lead"><?php echo $post_subtitle; ?></p>
                 <ul class="pg-hero-meta">
-                    <li><i class="fas fa-road"></i> <?php echo $post['dist']; ?> from Delhi</li>
-                    <li><i class="far fa-clock"></i> <?php echo $post['time']; ?> drive</li>
+                    <li><i class="fas fa-road"></i> <?php echo $post['dist'] . ($is_guide ? '' : ' from Delhi'); ?></li>
+                    <li><i class="far fa-clock"></i> <?php echo $post['time'] . ($is_guide ? '' : ' drive'); ?></li>
                     <li><i class="fas fa-book-open"></i> <?php echo $post['read']; ?> min read</li>
                 </ul>
             </div>
@@ -62,20 +63,20 @@ include __DIR__ . '/../header.php';
 
                 <div class="ar-inline-cta">
                     <div>
-                        <h3>Book a Delhi to <?php echo htmlspecialchars($dest); ?> Urbania</h3>
+                        <h3><?php echo $is_guide ? 'Book a Force Urbania in Delhi' : 'Book a Delhi to ' . htmlspecialchars($dest) . ' Urbania'; ?></h3>
                         <p>Luxury 9, 12 &amp; 16 seater Urbania with driver — fuel and tolls included.</p>
                     </div>
-                    <a href="<?php echo wa_link('Hi, I want to book an Urbania for a Delhi to ' . $dest . ' trip.'); ?>" target="_blank" rel="noopener" class="hp-btn hp-btn-gold"><i class="fab fa-whatsapp"></i> Get a quote</a>
+                    <a href="<?php echo wa_link($is_guide ? 'Hi, I read "' . html_entity_decode($post['title']) . '" and want an Urbania quote.' : 'Hi, I want to book an Urbania for a Delhi to ' . $dest . ' trip.'); ?>" target="_blank" rel="noopener" class="hp-btn hp-btn-gold"><i class="fab fa-whatsapp"></i> Get a quote</a>
                 </div>
             </article>
 
             <aside class="ar-side">
                 <div class="ar-box ar-book">
                     <h4>Plan this trip</h4>
-                    <strong>Delhi to <?php echo htmlspecialchars($dest); ?> by luxury Urbania</strong>
+                    <strong><?php echo $is_guide ? 'Luxury Force Urbania with driver' : 'Delhi to ' . htmlspecialchars($dest) . ' by luxury Urbania'; ?></strong>
                     <p>Chauffeur-driven Force Urbania from ₹40/km. Doorstep pickup across Delhi NCR.</p>
-                    <a href="<?php echo wa_link('Hi, I want to book an Urbania for a Delhi to ' . $dest . ' trip.'); ?>" target="_blank" rel="noopener" class="hp-btn hp-btn-gold"><i class="fab fa-whatsapp"></i> WhatsApp for quote</a>
-                    <a href="<?php echo $post['route']; ?>" class="hp-btn hp-btn-glass">View <?php echo htmlspecialchars($dest); ?> package</a>
+                    <a href="<?php echo wa_link($is_guide ? 'Hi, I read "' . html_entity_decode($post['title']) . '" and want an Urbania quote.' : 'Hi, I want to book an Urbania for a Delhi to ' . $dest . ' trip.'); ?>" target="_blank" rel="noopener" class="hp-btn hp-btn-gold"><i class="fab fa-whatsapp"></i> WhatsApp for quote</a>
+                    <a href="<?php echo $post['route']; ?>" class="hp-btn hp-btn-glass"><?php echo $is_guide ? 'See all Urbanias' : 'View ' . htmlspecialchars($dest) . ' package'; ?></a>
                 </div>
                 <?php if (count($toc) > 1): ?>
                 <div class="ar-box">
@@ -90,8 +91,8 @@ include __DIR__ . '/../header.php';
                 <div class="ar-box">
                     <h4>Trip facts</h4>
                     <ul class="ar-facts">
-                        <li><span>Distance</span><strong><?php echo $post['dist']; ?></strong></li>
-                        <li><span>Drive time</span><strong><?php echo $post['time']; ?></strong></li>
+                        <li><span><?php echo $is_guide ? 'Guide' : 'Distance'; ?></span><strong><?php echo $post['dist']; ?></strong></li>
+                        <li><span><?php echo $is_guide ? 'Covers' : 'Drive time'; ?></span><strong><?php echo $post['time']; ?></strong></li>
                         <li><span>Region</span><strong><?php echo $post['region']; ?></strong></li>
                         <li><span>Urbania from</span><strong>₹40/km</strong></li>
                     </ul>
@@ -138,6 +139,7 @@ include __DIR__ . '/../header.php';
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
     ?>
     </script>
+    <?php if (!empty($post_faqs)) { echo faq_schema($post_faqs); } ?>
 </main>
 
 <script>

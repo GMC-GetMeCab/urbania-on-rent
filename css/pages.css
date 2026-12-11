@@ -190,6 +190,8 @@
 .ar-content figure img { margin: 0; }
 .ar-content figcaption { font-size: .85rem; color: var(--hp-muted); text-align: center; margin-top: 10px; }
 .ar-content table { width: 100%; border-collapse: collapse; margin: 0 0 28px; font-size: .95rem; }
+.ar-content .ar-table { overflow-x: auto; margin: 0 0 28px; }
+.ar-content .ar-table table { margin: 0; }
 .ar-content th, .ar-content td { padding: 12px 14px; border: 1px solid var(--hp-line); text-align: left; }
 .ar-content th { background: var(--hp-soft); color: var(--hp-ink); }
 .ar-content blockquote { margin: 0 0 24px; padding: 20px 24px; border-left: 4px solid var(--hp-gold); background: var(--hp-soft); border-radius: 0 14px 14px 0; font-style: italic; }
