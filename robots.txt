@@ -42,6 +42,7 @@ Disallow: /theme_update.php
 Disallow: /update_pages.php
 Disallow: /update_seo_keywords.php
 Disallow: /update_whatsapp.php
+Disallow: /generate_image_sitemap.php
 Disallow: /*.py$
 Disallow: /*.json$
 Disallow: /innovacrysta_
@@ -53,3 +54,4 @@ Allow: /
 # Sitemaps
 Sitemap: https://urbaniaonrentdelhi.co.in/sitemap_index.xml
 Sitemap: https://urbaniaonrentdelhi.co.in/sitemap.xml
+Sitemap: https://urbaniaonrentdelhi.co.in/sitemap-images.xml

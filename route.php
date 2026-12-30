@@ -6,6 +6,7 @@ require_once __DIR__ . '/includes/site-data.php';
 require_once __DIR__ . '/includes/destinations-data.php';
 require_once __DIR__ . '/includes/services/ImageAltService.php';
 require_once __DIR__ . '/includes/route-seo-content.php';
+require_once __DIR__ . '/includes/image-seo.php';
 
 // Retrieve requested slug from GET or from REQUEST_URI
 $slug = isset($_GET['slug']) ? trim($_GET['slug']) : '';
@@ -95,6 +96,18 @@ $fare_16s = number_format($min_billable_km * 40);
       ]
     }
     </script>
+
+    <!-- Page photos for Google Images / Lens: the destination photo (with its Wikimedia Commons author and licence) and our Urbania -->
+<?php $route_images = urb_route_images($dest, $origin_name); ?>
+    <script type="application/ld+json"><?php echo json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'WebPage',
+        '@id' => $canonical_url . '#webpage',
+        'url' => $canonical_url,
+        'name' => $origin_name . ' to ' . $dest['destination'] . ' Urbania on Rent',
+        'primaryImageOfPage' => $route_images[0],
+        'image' => $route_images,
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
 
     <!-- Destination Hero Section -->
     <section class="destination-hero premium-hero" style="background: linear-gradient(135deg, rgba(11, 17, 32, 0.82), rgba(15, 23, 42, 0.75)), url('<?php echo htmlspecialchars($dest['hero_image']); ?>') no-repeat center center / cover; padding: 100px 0 80px; text-align: center; position: relative;">
