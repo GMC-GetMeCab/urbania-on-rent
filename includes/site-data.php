@@ -35,6 +35,16 @@ $fleet = [
 $blogs = [
     'delhi-to-jaipur'    => ['title' => 'The Ultimate Delhi to Jaipur Road Trip Guide', 'dest' => 'Jaipur', 'cat' => 'heritage', 'tag' => 'Heritage', 'region' => 'Rajasthan', 'dist' => '280 km', 'time' => '4 hrs', 'read' => 5, 'route' => 'delhi-to-jaipur-urbania.php',
         'excerpt' => 'The new expressway, a Neemrana Fort stop, and why a luxury Force Urbania on rent in Delhi is the best way to tour the Pink City.'],
+    'urbania-on-rent-in-rohini-north-delhi' => ['title' => 'Urbania on Rent in Rohini: North Delhi Pickup Guide', 'dest' => 'Local pickup', 'cat' => 'guide', 'tag' => 'Local pickup', 'region' => 'Delhi NCR', 'dist' => 'Local guide', 'time' => 'Rohini &amp; North Delhi', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Our office is in Begumpur, right next to Rohini. That means faster pickups and the chance to see your Urbania before you book.'],
+    'republic-day-long-weekend-2027-trips-by-urbania' => ['title' => 'Republic Day Long Weekend 2027: 6 Trips from Delhi by Urbania', 'dest' => 'Long weekend', 'cat' => 'guide', 'tag' => 'Long weekend', 'region' => 'North India', 'dist' => 'Trip ideas', 'time' => '23-26 Jan 2027', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Republic Day falls on a Tuesday in 2027. One day\'s leave gives you four days off. Here is where to go.'],
+    'agra-same-day-trip-by-urbania-taj-mahal' => ['title' => 'Agra Same Day Trip by Urbania: Taj Mahal and Back in One Day', 'dest' => 'Day trip', 'cat' => 'heritage', 'tag' => 'Day trip', 'region' => 'Uttar Pradesh', 'dist' => 'Day trip', 'time' => '1 day', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Leave early, see the Taj Mahal in morning light, and be home for dinner. A simple one-day plan for families and groups.'],
+    'force-urbania-inside-seats-luggage-features-guide' => ['title' => 'Inside a Force Urbania: Seats, Luggage Space and Features Explained', 'dest' => 'Fleet', 'cat' => 'guide', 'tag' => 'Fleet', 'region' => 'Delhi NCR', 'dist' => 'Fleet guide', 'time' => '9, 12, 16 seats', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Before you book, know what you get: seat layout, legroom, luggage space and the features that make long trips easy.'],
+    'school-college-educational-trip-by-urbania' => ['title' => 'School and College Trips by Urbania: A Safe Planning Guide', 'dest' => 'Students', 'cat' => 'guide', 'tag' => 'Students', 'region' => 'Delhi NCR', 'dist' => 'Group guide', 'time' => 'School &amp; college', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
+        'excerpt' => 'Teachers need safe, on-time transport and a clear plan. Here is a checklist for school and college trips by Urbania.'],
     'snowfall-trip-from-delhi-by-urbania-what-to-expect' => ['title' => 'Snowfall Trip from Delhi by Urbania: Where to Go and What to Expect', 'dest' => 'Snow trip', 'cat' => 'hill', 'tag' => 'Snow trip', 'region' => 'Himachal &amp; Uttarakhand', 'dist' => 'Snow guide', 'time' => '3 to 5 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
         'excerpt' => 'Snow is never guaranteed, but the right place and a spare day improve the odds a lot.'],
     'rajasthan-desert-winter-tour-jodhpur-jaisalmer-bikaner-urbania' => ['title' => 'Rajasthan Desert Winter Tour by Urbania: Jodhpur, Jaisalmer and Bikaner in 7 Days', 'dest' => 'Desert tour', 'cat' => 'heritage', 'tag' => 'Desert tour', 'region' => 'Rajasthan', 'dist' => 'Desert tour', 'time' => '7 days', 'read' => 4, 'route' => 'fleet.php', 'guide' => true,
@@ -280,6 +290,11 @@ $blogs = [
 ];
 
 $blog_landmark_alts = [
+    'urbania-on-rent-in-rohini-north-delhi' => 'Force Urbania ready for pickup in Rohini, North Delhi',
+    'republic-day-long-weekend-2027-trips-by-urbania' => 'Luxury Force Urbania for a long weekend family trip',
+    'agra-same-day-trip-by-urbania-taj-mahal' => 'Force Urbania for a Delhi to Agra day trip',
+    'force-urbania-inside-seats-luggage-features-guide' => 'Interior of a Force Urbania with pushback seats',
+    'school-college-educational-trip-by-urbania' => 'Force Urbania for a school or college group trip from Delhi',
     'snowfall-trip-from-delhi-by-urbania-what-to-expect' => 'Children sledging on snow in the Himachal hills',
     'rajasthan-desert-winter-tour-jodhpur-jaisalmer-bikaner-urbania' => 'Jaisalmer Fort glowing golden in the afternoon sun',
     'shimla-manali-kasol-tour-urbania-7-days' => 'Parvati river flowing through the valley near Kasol',
